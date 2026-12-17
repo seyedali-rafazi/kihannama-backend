@@ -80,7 +80,7 @@ def generate_full_orbit_polyline(
     raan_deg: float,
     mean_anomaly_deg: float,
     period_sec: float,
-    samples_count: int = 180
+    samples_count: int = 360
 ) -> List[float]:
     positions: List[float] = []
     for i in range(samples_count + 1):
